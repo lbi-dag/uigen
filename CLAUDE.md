@@ -47,6 +47,10 @@ UIGen is an AI-powered React component generator. Users describe components in a
 
 Authentication is optional. Anonymous users can generate components; registered users get project persistence via Prisma/SQLite. Server actions in `src/actions/` handle signUp/signIn/signOut and project CRUD.
 
+## Code Style
+
+Comment abundantly. All functions, non-trivial logic, and important decisions should have explanatory comments.
+
 ### Environment
 
 - `ANTHROPIC_API_KEY` — Optional. Without it, a mock provider returns static responses.
